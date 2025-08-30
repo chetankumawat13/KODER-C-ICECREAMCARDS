@@ -1,0 +1,66 @@
+@font-face {
+    font-family: ice;
+    src: url(/Sweetie\ Summer.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height:100%;
+    width: 100%;
+}
+
+#card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 70vh;
+    padding: 2vw;
+}
+
+.elem{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 23%;
+    border-top-left-radius: 20px;
+    overflow: hidden;
+}
+
+.elem img{
+    height: 70%;
+    width: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    z-index: 1;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    &:hover{
+        scale:1.3;
+    }
+
+}
+
+.elem .br{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5vw;
+    height: 30%;
+    width: 100%;
+    background-color: #CB7D27;
+    color: #3C2722;
+    z-index: 99;
+}
+
+.br h2{
+    font-family: ice;
+    font-size: 1.7vw;
+    text-transform: capitalize;
+}
